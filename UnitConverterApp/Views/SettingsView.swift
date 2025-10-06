@@ -11,7 +11,7 @@ struct SettingsView: View {
                 }
                 .pickerStyle(.segmented)
                 .onChange(of: settingsVM.settings.selectedTheme) { _ in
-                    settingsVM.saveSettings() // Tema değiştiğinde hemen kaydet
+                    settingsVM.saveSettings()
                 }
             }
 

@@ -50,7 +50,6 @@ struct UnitConversionManager {
     private func convertTemperature(_ value: Double, from: String, to: String) -> Double {
         if from == to { return value }
         
-        // Önce Celsius'a çevir
         var celsiusValue: Double
         switch from {
         case "Celsius": celsiusValue = value
@@ -59,7 +58,7 @@ struct UnitConversionManager {
         default: celsiusValue = value
         }
         
-        // Celsius'tan hedef birime
+        // Celsius
         switch to {
         case "Celsius": return celsiusValue
         case "Fahrenheit": return (celsiusValue * 9/5) + 32
@@ -80,7 +79,7 @@ struct UnitConversionManager {
         return value * fromValue / toValue
     }
     
-    // Para birimi (örnek sabit oranlar)
+    // Para birimi
     private func convertCurrency(_ value: Double, from: String, to: String) -> Double {
         let rates: [String: Double] = [
             "TRY": 1,

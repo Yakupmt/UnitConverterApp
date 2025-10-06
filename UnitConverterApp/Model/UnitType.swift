@@ -2,7 +2,6 @@ import SwiftUI
 import Foundation
 
 enum UnitType {
-    // Her kategori için uygun birim listesi
     static func units(for category: UnitCategory) -> [String] {
         switch category {
         case .length:

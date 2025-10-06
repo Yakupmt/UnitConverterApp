@@ -19,7 +19,7 @@ struct ContentView: View {
                 .tabItem { Label("Ayarlar", systemImage: "gear") }
                 .environmentObject(settingsVM)
         }
-        .preferredColorScheme(settingsVM.colorScheme) // 🔹 Burada tüm tablar için tema uygulanıyor
+        .preferredColorScheme(settingsVM.colorScheme)
     }
 }
 

@@ -14,7 +14,6 @@ final class SettingsViewModel: ObservableObject {
         manager.save(settings: settings)
     }
     
-    // Tema değiştiğinde sistemin kullandığı renk şemasını belirlemek için helper
     var colorScheme: ColorScheme {
         settings.selectedTheme.lowercased() == "dark" ? .dark : .light
     }

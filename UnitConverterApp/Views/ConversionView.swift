@@ -8,7 +8,6 @@ struct ConversionView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 25) {
-                
                 // Giriş Alanı
                 VStack(alignment: .leading, spacing: 10) {
                     Text("Değer Girin")
@@ -24,10 +23,8 @@ struct ConversionView: View {
                         .shadow(radius: 2)
                 }
                 .padding(.horizontal)
-                
                 // Birim Seçimi
                 HStack(spacing: 12) {
-
                     // Kaynak birim
                     VStack(alignment: .leading, spacing: 5) {
                         Text("Kaynak")
@@ -38,11 +35,11 @@ struct ConversionView: View {
                             ForEach(converterVM.availableUnits, id: \.self) { unit in
                                 Text(unit)
                                     .lineLimit(1)
-                                    .minimumScaleFactor(0.3) // Yazı küçülecek
+                                    .minimumScaleFactor(0.3)
                             }
                         }
                         .pickerStyle(.menu)
-                        .frame(maxWidth: .infinity) // Tek satır ve genişlik eşit
+                        .frame(maxWidth: .infinity)
                         .padding()
                         .background(Color(.systemGray6))
                         .cornerRadius(10)
@@ -92,7 +89,6 @@ struct ConversionView: View {
                         .shadow(radius: 3)
                 }
                 .padding(.horizontal)
-                
                 // Sonuç Kartı
                 if !converterVM.resultValue.isEmpty {
                     VStack(spacing: 10) {

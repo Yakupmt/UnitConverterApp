@@ -11,10 +11,9 @@ struct MainView: View {
                     ForEach(viewModel.categories) { category in
                         NavigationLink(
                             destination: ConversionView()
-                                .environmentObject(viewModel) // UnitConverterViewModel
-                                .environmentObject(conversionVM) // Tek instance
+                                .environmentObject(viewModel)
+                                .environmentObject(conversionVM)
                                 .onAppear {
-                                    // Seçilen kategoriye göre birimleri güncelle
                                     conversionVM.updateUnits(for: category)
                                 }
                         ) {
